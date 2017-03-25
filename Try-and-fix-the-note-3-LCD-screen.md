@@ -1,0 +1,4 @@
+I had created a new shattered Samsung mobile phone pertaining to over the calendar year currently and don't imagined to try to correct your [note 3 LCD](http://www.rootmi.com/samsung/samsung-galaxy-note-3.html) screen until eventually my spouse and i found a new metacafe online video describing tips on how to undertake it.
+This specific equipment provides every little thing you should correct your current shattered iphone 3gs plus much more.
+Never commit your number of possibly even us dollars to acquire the idea preset by simply "professionals" while antone could exchange a new screen which has a equipment this way.
+Amazing invest in that will made it easier for us preserve around $100 us dollars by updating your screen me.
